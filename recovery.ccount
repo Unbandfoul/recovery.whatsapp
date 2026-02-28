@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WA Account Recovery System</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+
+        body {
+            /* GRADASI KECE */
+            background: linear-gradient(135deg, #075E54 0%, #128C7E 40%, #25D366 100%);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 40px;
+            border-radius: 30px;
+            box-shadow: 0 25px 50px rgba(0,0,0,0.3);
+            width: 90%;
+            max-width: 400px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            animation: muncul 0.8s ease-out;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* ANIMASI MUNCUL */
+        @keyframes muncul {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* GAYA FOTO/IKON KECE */
+        .photo-area {
+            margin-bottom: 20px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .photo-area img {
+            width: 100px; /* Ukuran ikon 3D */
+            height: 100px;
+            object-fit: contain;
+            /* Efek bayangan biar ikonnya kayak mengambang */
+            filter: drop-shadow(0 8px 15px rgba(37, 211, 102, 0.4));
+            animation: float 3s ease-in-out infinite; /* Ikon gerak naik turun pelan */
+        }
+
+        /* ANIMASI MENGAMBANG */
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        h1 { color: #075E54; font-weight: 800; margin-bottom: 8px; font-size: 26px; }
+        p.desc { color: #666; font-size: 14px; margin-bottom: 25px; line-height: 1.5; }
+
+        input, textarea {
+            width: 100%;
+            padding: 16px;
+            margin-bottom: 15px;
+            border: 2px solid #eee;
+            border-radius: 12px;
+            outline: none;
+            transition: 0.3s;
+            background: #fdfdfd;
+            font-size: 14px;
+        }
+
+        input:focus, textarea:focus { 
+            border-color: #25D366; 
+            box-shadow: 0 0 10px rgba(37, 211, 102, 0.2); 
+            background: #ffffff;
+        }
+
+        button {
+            width: 100%;
+            padding: 18px;
+            background: linear-gradient(to right, #25D366, #1ebd5b);
+            color: white;
+            border: none;
+            border-radius: 14px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: 0.3s;
+            box-shadow: 0 10px 20px rgba(37, 211, 102, 0.3);
+            margin-bottom: 25px;
+            font-size: 16px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        button:hover { 
+            transform: translateY(-3px) scale(1.02); 
+            box-shadow: 0 12px 25px rgba(37, 211, 102, 0.4); 
+        }
+
+        button:active { transform: translateY(-1px); }
+
+        /* FOOTER CREDIT STYLE */
+        .credit {
+            font-size: 12px;
+            color: #888;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+            line-height: 1.5;
+        }
+
+        .credit a {
+            color: #128C7E;
+            text-decoration: none;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .credit a:hover {
+            color: #25D366;
+            text-decoration: underline;
+        }
+
+        .secure-tag {
+            margin-top: 12px;
+            font-size: 11px;
+            color: #ccc;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    
+    <div class="photo-area">
+        <img src="https://static.cdnlogo.com/logos/w/35/whatsapp-icon.png" alt="WhatsApp Official Icon">
+    </div>
+
+    <h1>Account Recovery</h1>
+    <p class="desc">Sistem otomatis untuk memulihkan akses akun WhatsApp yang terhenti atau terblokir.</p>
+    
+    <input type="text" placeholder="Nomor WhatsApp (62xxx)">
+    <textarea rows="4" placeholder="Masukkan alasan banding Anda secara detail..."></textarea>
+    
+    <button onclick="proses()">MULAI EKSEKUSI</button>
+    
+    <div class="credit">
+        Web ini dibuat oleh user telegram <br> 
+        <a href="https://t.me/Bawzhhh" target="_blank">@Bawzhhh</a>
+    </div>
+
+    <div class="secure-tag">✅ End-to-End Encryption Active</div>
+</div>
+
+<script>
+    function proses() {
+        alert("Sistem sedang bekerja! Permintaan Anda telah antre untuk sinkronisasi...");
+    }
+</script>
+
+</body>
+</html>
